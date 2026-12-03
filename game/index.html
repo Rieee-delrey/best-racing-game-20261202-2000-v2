@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Switchback Grand Prix</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #20242e; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: sans-serif; }
+  h1 { color: #f2c200; font-size: 20px; margin: 12px 0 4px; letter-spacing: 1px; }
+  p { color: #c9c9c9; font-size: 13px; margin: 0 0 12px; }
+  canvas { display: block; border: 2px solid #3a3f4a; border-radius: 6px; background: #7fae4e; }
+  #status { color: #e8e6da; font-size: 13px; margin: 10px 0 20px; }
+</style>
+</head>
+<body>
+<h1>SWITCHBACK GRAND PRIX</h1>
+<p>Arrows / WASD to drive &middot; SPACE to drift &middot; P to pause &middot; 1/2/3 to change track</p>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="status" aria-live="polite">Loading&hellip;</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
